@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 386
+slug  : the-whetstone-protocol
+seal  : 11ca1eaee8249d4a829f7ee7b0db0c0e5d91da889e21c0b1eb15066b9d711d6d
+prev  : c2e1d998a36473476f4916c1926b14ce6a64813880051a4aa6012b4bea65c220
+link  : 78e03063478dad63bed5d3e04753e17c2fa2260c5419db1c88f1ce1d470642c3
+head  : 3447d3a0533aaf1e29a8bdc67a9774884fb3ae9dbc8a17064b7a008ca3c4ec90
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
